@@ -667,7 +667,7 @@ function actualizeazaFactura(params) {
 function getSuiviBadge() {
   try {
     var r = UrlFetchApp.fetch(
-      "https://script.google.com/macros/s/AKfycbzmllvljiDAE50xaaLQJDxY94ef63_Ru0HjCtX2kv_GZmcLR_g7lR_r2nWjk-F0PRc83A/exec?api=compteurs",
+      "https://script.google.com/macros/s/AKfycbwLrH5gsbgIQhnqFjEkfg3SsXVX-CnKhZ44qVpvHi69u7Z8LtSTJ9Zh_dqf7ff1wb4zXw/exec?api=compteurs&u=ioan-21b07d43b2",
       { muteHttpExceptions: true, followRedirects: true }
     );
     return JSON.parse(r.getContentText()).materiel || 0;
